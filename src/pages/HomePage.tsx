@@ -5,6 +5,7 @@ import { MovieCarousel } from '../components/MovieCarousel';
 import { MoodSelector } from '../components/MoodSelector';
 import { Sparkles, Play, Check, Plus, Star } from 'lucide-react';
 import { MovieCard } from '../components/MovieCard';
+import { getSafeImageUrl } from '../utils/imageUtils';
 
 export const HomePage: React.FC = () => {
   const { movies, setSelectedTrailerUrl, toggleWatchlist, watchlist, setSelectedMovie } = useApp();
@@ -32,7 +33,7 @@ export const HomePage: React.FC = () => {
       <section className="relative p-6 sm:p-8 md:p-10 rounded-3xl bg-gradient-to-r from-cinematic-900 via-cinematic-850 to-cinematic-950 border border-gold-500/30 shadow-2xl overflow-hidden group">
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-15 blur-md -z-10 group-hover:scale-105 transition-transform duration-700"
-          style={{ backgroundImage: `url(${tonightsPick.backdrop})` }}
+          style={{ backgroundImage: `url(${getSafeImageUrl(tonightsPick.backdrop)})` }}
         />
         
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
@@ -119,7 +120,7 @@ export const HomePage: React.FC = () => {
 
         <div className="flex flex-col sm:flex-row items-center gap-4 p-4 rounded-xl bg-cinematic-950 border border-white/5">
           <img
-            src={continueWatching.backdrop}
+            src={getSafeImageUrl(continueWatching.backdrop)}
             alt={continueWatching.title}
             loading="lazy"
             onError={(e) => {

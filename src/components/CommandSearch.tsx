@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { useApp } from '../context/AppContext';
 import { Search, X, Film, Star, Clock, Sparkles } from 'lucide-react';
 import { Movie } from '../types';
+import { getSafeImageUrl } from '../utils/imageUtils';
 
 export const CommandSearch: React.FC = () => {
   const { 
@@ -139,7 +140,7 @@ export const CommandSearch: React.FC = () => {
                     }`}
                   >
                     <img
-                      src={movie.poster}
+                      src={getSafeImageUrl(movie.poster)}
                       alt={movie.title}
                       loading="lazy"
                       onError={(e) => {

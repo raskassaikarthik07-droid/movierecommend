@@ -46,7 +46,7 @@ const AppContent: React.FC = () => {
       <Navbar />
 
       {/* Main Content Area */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 md:px-8 pt-4 relative z-10">
+      <main className="flex-1 w-full max-w-[1920px] mx-auto px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 pt-4 relative z-10">
         {activeTab === 'home' && <HomePage />}
         {activeTab === 'explore' && <ExplorePage />}
         {activeTab === 'watchlist' && <WatchlistPage />}
@@ -56,7 +56,7 @@ const AppContent: React.FC = () => {
       </main>
 
       {/* Footer */}
-      <footer className="relative z-10 border-t border-white/10 py-8 px-4 md:px-8 bg-cinematic-950/80 text-center text-xs text-cinematic-400 space-y-2">
+      <footer className="relative z-10 border-t border-white/10 py-8 px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 bg-cinematic-950/80 text-center text-xs text-cinematic-400 space-y-2">
         <div className="flex items-center justify-center gap-2 font-display font-bold text-sm text-white">
           <span>CINE<span className="text-gold-500">VAULT</span> 2.0</span>
         </div>

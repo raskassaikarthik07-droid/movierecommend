@@ -1,6 +1,7 @@
 import React from 'react';
 import { useApp } from '../context/AppContext';
 import { Columns3, Plus, X, Award, Star, Clock, Trophy, Sparkles } from 'lucide-react';
+import { getSafeImageUrl } from '../utils/imageUtils';
 
 export const ComparePage: React.FC = () => {
   const { 
@@ -60,7 +61,7 @@ export const ComparePage: React.FC = () => {
                 </button>
 
                 <img
-                  src={movie.poster}
+                  src={getSafeImageUrl(movie.poster)}
                   alt={movie.title}
                   loading="lazy"
                   onError={(e) => {

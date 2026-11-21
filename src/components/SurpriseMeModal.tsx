@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useApp } from '../context/AppContext';
 import { Movie } from '../types';
 import { Sparkles, Play, Plus, Check, Star, RefreshCw, X, Film } from 'lucide-react';
+import { getSafeImageUrl } from '../utils/imageUtils';
 
 export const SurpriseMeModal: React.FC = () => {
   const { 
@@ -53,7 +54,7 @@ export const SurpriseMeModal: React.FC = () => {
         {/* Background Subtle Backdrop */}
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-20 blur-xl -z-10"
-          style={{ backgroundImage: `url(${currentMovie.backdrop})` }}
+          style={{ backgroundImage: `url(${getSafeImageUrl(currentMovie.backdrop)})` }}
         />
 
         {/* Close Button */}
@@ -73,7 +74,7 @@ export const SurpriseMeModal: React.FC = () => {
         {/* Poster Reel Box */}
         <div className="relative mx-auto w-48 h-72 rounded-2xl overflow-hidden shadow-2xl border-2 border-gold-500/50 bg-cinematic-950 group">
           <img
-            src={currentMovie.poster}
+            src={getSafeImageUrl(currentMovie.poster)}
             alt={currentMovie.title}
             loading="lazy"
             onError={(e) => {

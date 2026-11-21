@@ -73,7 +73,7 @@ export const MovieCarousel: React.FC<MovieCarouselProps> = ({ title, subtitle, b
         className="flex items-center gap-4 md:gap-6 overflow-x-auto no-scrollbar py-2 px-1 scroll-smooth"
       >
         {movies.map(movie => (
-          <div key={movie.id} className="w-[180px] sm:w-[200px] md:w-[220px] shrink-0">
+          <div key={movie.id} className="w-[180px] sm:w-[200px] md:w-[220px] lg:w-[230px] xl:w-[240px] shrink-0">
             <MovieCard movie={movie} />
           </div>
         ))}

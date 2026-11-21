@@ -19,7 +19,7 @@ export const MoodSelector: React.FC = () => {
 
   const matchedMovies = movies
     .filter(m => m.moods.includes(selectedMood))
-    .slice(0, 4);
+    .slice(0, 6);
 
   return (
     <section className="space-y-6 py-6 p-6 rounded-3xl bg-gradient-to-b from-cinematic-900 to-cinematic-950 border border-white/10 shadow-2xl relative overflow-hidden">
@@ -74,7 +74,7 @@ export const MoodSelector: React.FC = () => {
           </span>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-5">
           {matchedMovies.map(movie => (
             <div key={movie.id} className="relative">
               <div className="absolute top-2 left-2 z-20 px-2 py-0.5 rounded-md bg-gold-500 text-cinematic-950 font-black text-[10px]">

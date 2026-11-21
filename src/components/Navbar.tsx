@@ -36,8 +36,8 @@ export const Navbar: React.FC = () => {
   ];
 
   return (
-    <header className="sticky top-0 z-40 w-full px-4 md:px-8 py-3.5 transition-all">
-      <div className="max-w-7xl mx-auto glass-panel rounded-2xl px-5 py-3 flex items-center justify-between shadow-2xl border border-white/10 backdrop-blur-xl bg-cinematic-950/80">
+    <header className="sticky top-0 z-40 w-full px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16 py-3.5 transition-all">
+      <div className="w-full max-w-[1920px] mx-auto glass-panel rounded-2xl px-5 sm:px-7 py-3 flex items-center justify-between shadow-2xl border border-white/10 backdrop-blur-xl bg-cinematic-950/80">
         
         {/* Brand Logo */}
         <div 

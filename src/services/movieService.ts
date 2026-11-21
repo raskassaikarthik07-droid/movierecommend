@@ -28,7 +28,7 @@ const transformTmdbMovie = (tmdbMovie: any): Movie => {
     genres: genreNames,
     runtime: tmdbMovie.runtime || 120,
     poster: tmdbMovie.poster_path ? getTmdbImageUrl(tmdbMovie.poster_path, 'w780') : 'https://image.tmdb.org/t/p/w780/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg',
-    backdrop: tmdbMovie.backdrop_path ? getTmdbImageUrl(tmdbMovie.backdrop_path, 'original') : 'https://image.tmdb.org/t/p/original/rAiYTfKGqDCRIIqo6LEuPJevZzB.jpg',
+    backdrop: tmdbMovie.backdrop_path ? getTmdbImageUrl(tmdbMovie.backdrop_path, 'original') : 'https://image.tmdb.org/t/p/original/xJHokMbljvjADYdit5fK5VQsXEG.jpg',
     description: tmdbMovie.overview || 'No overview available.',
     director: tmdbMovie.credits?.crew?.find((c: any) => c.job === 'Director')?.name || 'Renowned Director',
     cast: tmdbMovie.credits?.cast?.slice(0, 5).map((c: any) => c.name) || ['Lead Actor', 'Supporting Actor'],

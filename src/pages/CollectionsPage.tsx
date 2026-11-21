@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useApp } from '../context/AppContext';
 import { FolderHeart, Plus, Trash2, Film, X } from 'lucide-react';
 import { MovieCard } from '../components/MovieCard';
+import { getSafeImageUrl } from '../utils/imageUtils';
 
 export const CollectionsPage: React.FC = () => {
   const { 
@@ -85,7 +86,7 @@ export const CollectionsPage: React.FC = () => {
           </div>
 
           {collectionMovies.length > 0 ? (
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 gap-4 md:gap-6">
               {collectionMovies.map(movie => (
                 <MovieCard key={movie.id} movie={movie} />
               ))}
@@ -100,7 +101,7 @@ export const CollectionsPage: React.FC = () => {
         </div>
       ) : (
         /* Collections Grid */
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {collections.map(col => {
             const colMovies = movies.filter(m => col.movieIds.includes(m.id)).slice(0, 4);
 
@@ -116,7 +117,7 @@ export const CollectionsPage: React.FC = () => {
                     colMovies.map(m => (
                       <img
                         key={m.id}
-                        src={m.poster}
+                        src={getSafeImageUrl(m.poster)}
                         alt={m.title}
                         loading="lazy"
                         onError={(e) => {

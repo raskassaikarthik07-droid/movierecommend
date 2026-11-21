@@ -38,7 +38,7 @@ export const Hero: React.FC<HeroProps> = ({ movie }) => {
   }, []);
 
   return (
-    <section className="relative w-full min-h-[85vh] md:min-h-[90vh] flex items-end pb-12 pt-8 px-4 md:px-12 overflow-hidden rounded-3xl mb-12 shadow-2xl border border-white/10 group bg-cinematic-950">
+    <section className="relative w-full min-h-[80vh] md:min-h-[85vh] lg:min-h-[88vh] flex items-end pb-12 pt-8 px-6 sm:px-10 md:px-14 lg:px-16 overflow-hidden rounded-3xl mb-12 shadow-2xl border border-white/10 group bg-cinematic-950">
       {/* Background Image Layer with Parallax */}
       <div 
         className="absolute inset-0 bg-cover bg-center scale-105 transition-transform duration-700 ease-out bg-cinematic-950"
@@ -56,7 +56,7 @@ export const Hero: React.FC<HeroProps> = ({ movie }) => {
 
       {/* Hero Content Box */}
       <div 
-        className="relative z-20 max-w-3xl space-y-5 animate-slide-up"
+        className="relative z-20 max-w-4xl space-y-5 animate-slide-up"
         style={{ transform: `translate3d(${mousePos.x * 0.3}px, ${mousePos.y * 0.3}px, 0)` }}
       >
         {/* Spotlight Tag */}
