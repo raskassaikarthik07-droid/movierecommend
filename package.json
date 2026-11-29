@@ -2,7 +2,22 @@
   "name": "cinevault",
   "private": true,
   "version": "2.0.0",
+  "description": "Cinema-grade movie discovery & recommendation platform with mood explorer, watchlist, and movie comparison",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raskassaikarthik07-droid/movierecommend.git"
+  },
+  "keywords": [
+    "movies",
+    "movie-recommendation",
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "tmdb",
+    "cinevault"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",

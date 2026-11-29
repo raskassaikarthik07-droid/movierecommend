@@ -53,7 +53,14 @@
 - Global keyboard-driven spotlight search.
 - Filter through titles, cast members, directors, and genres in milliseconds.
 
-### 🌐 8. Dual Data Architecture (Online & Offline Ready)
+### ⌨️ 8. Keyboard Shortcuts
+| Shortcut | Action |
+|---|---|
+| `Ctrl + K` / `Cmd + K` | Open Command Palette search |
+| `/` | Focus search bar immediately |
+| `Esc` | Close search palette, modals, or details drawer |
+
+### 🌐 9. Dual Data Architecture (Online & Offline Ready)
 - **Zero-Setup Offline Mode**: Pre-loaded with 30 iconic, hand-curated movies with complete metadata, posters, and cast info.
 - **Live TMDB Integration**: Plug in your TMDB API key to unlock millions of titles, live trailers, trending charts, and real-time box office data.
 
