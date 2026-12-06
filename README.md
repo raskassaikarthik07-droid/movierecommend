@@ -130,42 +130,69 @@
 
 ```plaintext
 movierecommend/
-├── public/                 # Static assets & favicon
 ├── src/
-│   ├── components/         # Reusable UI components
-│   │   ├── CommandSearch.tsx   # Global Ctrl+K search palette
-│   │   ├── Footer.tsx          # Cinematic site footer
-│   │   ├── Hero.tsx            # Full-width spotlight banner
-│   │   ├── MoodSelector.tsx    # Emotional mood filter grid
-│   │   ├── MovieCard.tsx       # Movie card with hover effects & actions
-│   │   ├── MovieCarousel.tsx   # Horizontal scroll movie rails
-│   │   ├── Navbar.tsx          # Top navigation with search & watchlist link
-│   │   ├── SurpriseMeModal.tsx # Roulette modal picker
-│   │   └── ...
+│   ├── components/              # Reusable UI components
+│   │   ├── CommandSearch.tsx    # Global Ctrl+K search palette
+│   │   ├── FilterDrawer.tsx     # Advanced genre/year/rating filters
+│   │   ├── Hero.tsx             # Full-width spotlight banner
+│   │   ├── MobileNavbar.tsx     # Responsive mobile navigation bar
+│   │   ├── MoodSelector.tsx     # Emotional mood filter grid
+│   │   ├── MovieCard.tsx        # Movie card with hover effects & actions
+│   │   ├── MovieCarousel.tsx    # Horizontal scroll movie rails
+│   │   ├── MovieDetailsModal.tsx# Deep-dive specs, cast, & recommendations
+│   │   ├── Navbar.tsx           # Top navigation with search & watchlist link
+│   │   ├── SurpriseMeModal.tsx  # Roulette modal picker
+│   │   ├── Toast.tsx            # Notification toast feedback
+│   │   └── TrailerPlayerModal.tsx # Embedded trailer modal
+│   ├── context/
+│   │   └── AppContext.tsx       # Global state, watchlist & collections
 │   ├── data/
-│   │   └── mockMovies.ts   # 30+ curated movies with verified CDN assets
-│   ├── pages/              # Primary view pages
-│   │   ├── HomePage.tsx        # Main landing & curated rails
-│   │   ├── ExplorePage.tsx     # Filterable movie catalog
-│   │   ├── MovieDetailsPage.tsx# Deep-dive specs, cast, & recommendations
-│   │   ├── WatchlistPage.tsx   # Saved films & Movie DNA analytics
-│   │   ├── CollectionsPage.tsx # Custom user shelves
-│   │   └── ComparePage.tsx     # Side-by-side comparison tool
+│   │   └── mockMovies.ts        # 30+ curated movies with verified CDN assets
+│   ├── pages/                   # Primary view pages
+│   │   ├── HomePage.tsx         # Main landing & curated rails
+│   │   ├── ExplorePage.tsx      # Filterable movie catalog
+│   │   ├── WatchlistPage.tsx    # Saved & watched films
+│   │   ├── CollectionsPage.tsx  # Custom user shelves
+│   │   ├── ComparePage.tsx      # Side-by-side comparison tool
+│   │   └── ProfilePage.tsx      # Movie DNA analytics & taste profile
 │   ├── services/
-│   │   └── movieService.ts # Dual-engine service (TMDB API + Fallback)
+│   │   └── movieService.ts      # Dual-engine service (TMDB API + Fallback)
 │   ├── types/
-│   │   └── movie.ts        # TypeScript schemas & interfaces
+│   │   └── index.ts             # TypeScript schemas & interfaces
 │   ├── utils/
-│   │   └── imageUtils.ts   # Resilient image URL resolver & SVG fallback
-│   ├── App.tsx             # Root layout & routing logic
-│   ├── index.css           # Tailwind custom base & utility layers
-│   └── main.tsx            # React application entry point
-├── .env.example            # Sample environment variables
-├── index.html              # HTML shell & font definitions
-├── package.json            # Dependencies and scripts
-├── tailwind.config.js      # Custom theme colors (cinematic, gold, etc.)
-└── vite.config.ts          # Vite configuration
+│   │   └── imageUtils.ts        # Resilient image URL resolver & SVG fallback
+│   ├── App.tsx                  # Root layout & view switching
+│   ├── index.css                # Tailwind custom base & utility layers
+│   └── main.tsx                 # React application entry point
+├── .env.example                 # Sample environment variables
+├── index.html                   # HTML shell & font definitions
+├── netlify.toml                 # Netlify build & SPA redirect config
+├── package.json                 # Dependencies and scripts
+├── tailwind.config.js           # Custom theme colors (cinematic, gold, etc.)
+└── vite.config.ts               # Vite configuration
 ```
+
+---
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the Vite development server with HMR |
+| `npm run build` | Type-checks with `tsc` and builds production assets into `dist/` |
+| `npm run preview` | Serves the production `dist/` build locally for verification |
+| `npm run lint` | Runs ESLint across the project |
+
+---
+
+## ☁️ Deployment (Netlify)
+
+This repository includes a pre-configured `netlify.toml` for single-page application (SPA) routing:
+- **Build command**: `npm run build`
+- **Publish directory**: `dist`
+- **Redirects**: All routes (`/*`) rewrite to `/index.html` with status `200`.
+
+If deploying with live TMDB data, add `VITE_TMDB_API_KEY` in your Netlify site's **Environment Variables** settings.
 
 ---
 
@@ -180,4 +207,4 @@ CineVault uses a custom-tailored dark cinematic palette:
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the MIT License.
