@@ -207,4 +207,4 @@ CineVault uses a custom-tailored dark cinematic palette:
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](LICENSE).
