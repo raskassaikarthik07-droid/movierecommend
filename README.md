@@ -19,6 +19,7 @@
 - [Available Scripts](#-available-scripts)
 - [Deployment (Netlify)](#-deployment-netlify)
 - [Color Palette & Design System](#-color-palette--design-system)
+- [Troubleshooting & Resilience](#-troubleshooting--resilience)
 - [Contributing](#-contributing)
 - [License](#-license)
 
@@ -216,6 +217,13 @@ CineVault uses a custom-tailored dark cinematic palette:
 - **Cinematic Black & Obsidian**: `#05070a`, `#0a0d14`, `#10141f` (Deep OLED-friendly backgrounds)
 - **Cinema Gold**: `#f59e0b`, `#fbbf24` (Accents, star ratings, and badges)
 - **Atmospheric Glows**: Subtle radial gradient backdrops and backdrop blur layers
+
+---
+
+## 🛠️ Troubleshooting & Resilience
+
+- **TMDB API Unreachable / No API Key**: If `VITE_TMDB_API_KEY` is omitted or the TMDB endpoint is blocked by your network/ISP, CineVault automatically falls back to its built-in 30+ movie dataset with verified CDN posters and backdrops.
+- **Image Loading Protection**: All movie posters and backdrops pass through `getSafeImageUrl` (`src/utils/imageUtils.ts`) with an inline SVG fallback so broken URLs never leave blank cards.
 
 ---
 
