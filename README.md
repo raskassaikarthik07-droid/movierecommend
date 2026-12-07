@@ -10,6 +10,20 @@
 
 ---
 
+## 📑 Table of Contents
+
+- [Key Features](#-key-features)
+- [Tech Stack](#️-tech-stack)
+- [Getting Started](#-getting-started)
+- [Project Structure](#-project-structure)
+- [Available Scripts](#-available-scripts)
+- [Deployment (Netlify)](#-deployment-netlify)
+- [Color Palette & Design System](#-color-palette--design-system)
+- [Contributing](#-contributing)
+- [License](#-license)
+
+---
+
 ## ✨ Key Features
 
 ### 🌟 1. Cinema-Grade Expansive Layout
@@ -202,6 +216,18 @@ CineVault uses a custom-tailored dark cinematic palette:
 - **Cinematic Black & Obsidian**: `#05070a`, `#0a0d14`, `#10141f` (Deep OLED-friendly backgrounds)
 - **Cinema Gold**: `#f59e0b`, `#fbbf24` (Accents, star ratings, and badges)
 - **Atmospheric Glows**: Subtle radial gradient backdrops and backdrop blur layers
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feat/amazing-feature`)
+3. Commit your changes (`git commit -m "feat: add amazing feature"`)
+4. Push to the branch (`git push origin feat/amazing-feature`)
+5. Open a Pull Request
 
 ---
 
