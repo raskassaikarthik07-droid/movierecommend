@@ -213,10 +213,11 @@ If deploying with live TMDB data, add `VITE_TMDB_API_KEY` in your Netlify site's
 
 ## 🎨 Color Palette & Design System
 
-CineVault uses a custom-tailored dark cinematic palette:
-- **Cinematic Black & Obsidian**: `#05070a`, `#0a0d14`, `#10141f` (Deep OLED-friendly backgrounds)
-- **Cinema Gold**: `#f59e0b`, `#fbbf24` (Accents, star ratings, and badges)
-- **Atmospheric Glows**: Subtle radial gradient backdrops and backdrop blur layers
+CineVault uses a custom-tailored dark cinematic palette defined in `tailwind.config.js`:
+- **Cinematic Black & Obsidian**: `#07080B` (`cinematic-950`), `#0C0E14` (`cinematic-900`), `#11141E` (`cinematic-850`)
+- **Cinema Gold**: `#E5A93C` (`gold-500`), `#FACC15` (`gold-400`) for ratings, badges, and highlights
+- **Accent Tones**: Amber (`#E5A93C`), Crimson (`#E11D48`), Cyan (`#06B6D4`), and Purple (`#8B5CF6`)
+- **Typography**: `Space Grotesk` for display headings and `Inter` for body UI
 
 ---
 
