@@ -20,6 +20,7 @@
 - [Deployment (Netlify)](#-deployment-netlify)
 - [Color Palette & Design System](#-color-palette--design-system)
 - [Responsive Layout & Browser Support](#-responsive-layout--browser-support)
+- [Data Persistence & Privacy](#-data-persistence--privacy)
 - [Troubleshooting & Resilience](#-troubleshooting--resilience)
 - [Contributing](#-contributing)
 - [License](#-license)
@@ -227,6 +228,18 @@ CineVault uses a custom-tailored dark cinematic palette defined in `tailwind.con
 - **Ultra-Wide Desktop (`1920px+`)**: Full-bleed hero banners, 5–7 column responsive grids, and symmetric edge padding (`px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16`).
 - **Mobile & Tablet**: Dedicated bottom navigation (`MobileNavbar.tsx`) and touch-friendly horizontal movie carousels.
 - **Supported Browsers**: Chrome, Edge, Firefox, and Safari (modern evergreen releases).
+
+---
+
+## 🔒 Data Persistence & Privacy
+
+All personal library data is stored locally in your browser via `localStorage` — no account or external database is required:
+- `cv_watchlist` — Saved movies to watch later
+- `cv_favorites` — Favorited films
+- `cv_watched` — Watched history
+- `cv_ratings` — Personal movie ratings
+- `cv_collections` — Custom user-created collections
+- `cv_theme` — Theme preference
 
 ---
 
