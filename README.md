@@ -19,6 +19,7 @@
 - [Available Scripts](#-available-scripts)
 - [Deployment (Netlify)](#-deployment-netlify)
 - [Color Palette & Design System](#-color-palette--design-system)
+- [Responsive Layout & Browser Support](#-responsive-layout--browser-support)
 - [Troubleshooting & Resilience](#-troubleshooting--resilience)
 - [Contributing](#-contributing)
 - [License](#-license)
@@ -218,6 +219,14 @@ CineVault uses a custom-tailored dark cinematic palette defined in `tailwind.con
 - **Cinema Gold**: `#E5A93C` (`gold-500`), `#FACC15` (`gold-400`) for ratings, badges, and highlights
 - **Accent Tones**: Amber (`#E5A93C`), Crimson (`#E11D48`), Cyan (`#06B6D4`), and Purple (`#8B5CF6`)
 - **Typography**: `Space Grotesk` for display headings and `Inter` for body UI
+
+---
+
+## 🖥️ Responsive Layout & Browser Support
+
+- **Ultra-Wide Desktop (`1920px+`)**: Full-bleed hero banners, 5–7 column responsive grids, and symmetric edge padding (`px-4 sm:px-6 md:px-10 lg:px-12 xl:px-16`).
+- **Mobile & Tablet**: Dedicated bottom navigation (`MobileNavbar.tsx`) and touch-friendly horizontal movie carousels.
+- **Supported Browsers**: Chrome, Edge, Firefox, and Safari (modern evergreen releases).
 
 ---
 

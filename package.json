@@ -3,6 +3,7 @@
   "private": true,
   "version": "2.0.0",
   "description": "Cinema-grade movie discovery & recommendation platform with mood explorer, watchlist, and movie comparison",
+  "homepage": "https://github.com/raskassaikarthik07-droid/movierecommend#readme",
   "type": "module",
   "repository": {
     "type": "git",
