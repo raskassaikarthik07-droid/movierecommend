@@ -139,7 +139,10 @@
    ```env
    VITE_TMDB_API_KEY=your_tmdb_api_key_here
    ```
-   > *Note: If no API key is provided, CineVault seamlessly operates in offline mode with its curated 30+ film catalog.*
+
+   | Variable | Required | Default / Fallback | Description |
+   |---|---|---|---|
+   | `VITE_TMDB_API_KEY` | No | Built-in 30+ movie catalog | TMDB v3 API key for live trending/search data |
 
 4. **Launch the development server**:
    ```bash
