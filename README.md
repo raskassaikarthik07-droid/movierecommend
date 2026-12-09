@@ -32,6 +32,7 @@
 
 ### 🌟 1. Cinema-Grade Expansive Layout
 - **Full Widescreen Experience**: Dynamically expands across monitors up to `1920px+` ultra-wide screens with balanced edge-to-edge padding.
+- **Dynamic Atmospheric Backdrop**: Hovering over movie cards smoothly transitions a blurred ambient backdrop (`hoveredBackdrop`) paired with subtle film-grain and radial glow layers.
 - **High-Fidelity Visuals**: Features high-resolution movie posters and panoramic backdrops served via fast CDNs.
 - **Fail-Safe Image Engine**: Built-in resilient image resolver with automatic SVG fallbacks to guarantee 100% render reliability without broken images or blank cards.
 
