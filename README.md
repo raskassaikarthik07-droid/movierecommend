@@ -13,6 +13,7 @@
 ## 📑 Table of Contents
 
 - [Key Features](#-key-features)
+- [Application Views & Navigation](#-application-views--navigation)
 - [Tech Stack](#️-tech-stack)
 - [Getting Started](#-getting-started)
 - [Project Structure](#-project-structure)
@@ -80,6 +81,19 @@
 ### 🌐 9. Dual Data Architecture (Online & Offline Ready)
 - **Zero-Setup Offline Mode**: Pre-loaded with 30 iconic, hand-curated movies with complete metadata, posters, and cast info.
 - **Live TMDB Integration**: Plug in your TMDB API key to unlock millions of titles, live trailers, trending charts, and real-time box office data.
+
+---
+
+## 🧭 Application Views & Navigation
+
+| View | Page Component | Description |
+|---|---|---|
+| `home` | `HomePage.tsx` | Spotlight hero banner, mood selector, and curated horizontal movie rails |
+| `explore` | `ExplorePage.tsx` | Full filterable catalog with genre, year, and rating controls |
+| `watchlist` | `WatchlistPage.tsx` | Personal watchlist and watched film tracker |
+| `collections` | `CollectionsPage.tsx` | Custom user-created movie shelves |
+| `compare` | `ComparePage.tsx` | Side-by-side comparison across ratings, runtime, and box office |
+| `profile` | `ProfilePage.tsx` | Movie DNA analytics, genre breakdown, and taste profile |
 
 ---
 
