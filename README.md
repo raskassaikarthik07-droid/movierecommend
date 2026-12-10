@@ -23,6 +23,7 @@
 - [Responsive Layout & Browser Support](#-responsive-layout--browser-support)
 - [Data Persistence & Privacy](#-data-persistence--privacy)
 - [Troubleshooting & Resilience](#-troubleshooting--resilience)
+- [Quick Verification Checklist](#-quick-verification-checklist)
 - [Contributing](#-contributing)
 - [License](#-license)
 
@@ -265,6 +266,15 @@ All personal library data is stored locally in your browser via `localStorage` â
 
 - **TMDB API Unreachable / No API Key**: If `VITE_TMDB_API_KEY` is omitted or the TMDB endpoint is blocked by your network/ISP, CineVault automatically falls back to its built-in 30+ movie dataset with verified CDN posters and backdrops.
 - **Image Loading Protection**: All movie posters and backdrops pass through `getSafeImageUrl` (`src/utils/imageUtils.ts`) with an inline SVG fallback so broken URLs never leave blank cards.
+
+---
+
+## âœ… Quick Verification Checklist
+
+Before opening a pull request or deploying:
+1. Run `npm run build` to verify TypeScript compilation (`tsc`) and Vite bundling succeed cleanly.
+2. Run `npm run lint` to confirm zero ESLint errors.
+3. Run `npm run preview` and test `Ctrl + K` search, mood filtering, watchlist persistence, and widescreen responsiveness.
 
 ---
 
