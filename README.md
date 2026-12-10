@@ -80,8 +80,8 @@
 | `Esc` | Close search palette, modals, or details drawer |
 
 ### 🌐 9. Dual Data Architecture (Online & Offline Ready)
-- **Zero-Setup Offline Mode**: Pre-loaded with 30 iconic, hand-curated movies with complete metadata, posters, and cast info.
-- **Live TMDB Integration**: Plug in your TMDB API key to unlock millions of titles, live trailers, trending charts, and real-time box office data.
+- **Zero-Setup Offline Mode**: Pre-loaded with 30 iconic, hand-curated movies (`MOCK_MOVIES`) with complete metadata, posters, and cast info.
+- **Live TMDB Integration**: Plug in `VITE_TMDB_API_KEY` to query TMDB v3 via `src/services/movieService.ts`, where `transformTmdbMovie` normalizes credits, trailers, image URLs (`getTmdbImageUrl`), and mood tags (`deriveMoodsFromGenres`).
 
 ---
 
