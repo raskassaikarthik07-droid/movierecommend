@@ -68,9 +68,9 @@
   - Preferred release eras (Golden Age, 80s/90s classics, Modern era)
   - Average rating taste curve and watch statistics
 
-### ⚡ 7. Instant Command Palette (`Ctrl + K` or `/`)
-- Global keyboard-driven spotlight search.
-- Filter through titles, cast members, directors, and genres in milliseconds.
+### ⚡ 7. Instant Command Palette (`Ctrl + K` / `Cmd + K`)
+- Global keyboard-driven spotlight search with arrow-key navigation and recent search quick-picks.
+- Instantly filters up to 8 top matches across **titles**, **directors**, **cast members**, and **genres**.
 
 ### ⌨️ 8. Keyboard Shortcuts
 | Shortcut | Action |
