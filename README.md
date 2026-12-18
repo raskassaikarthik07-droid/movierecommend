@@ -108,7 +108,7 @@
 |---|---|
 | **Frontend Framework** | [React 18](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) |
 | **Build Tool & Bundler** | [Vite 6](https://vitejs.dev/) |
-| **Styling & Design System** | [Tailwind CSS 3.4](https://tailwindcss.com/) with Custom Cinema Palette |
+| **Styling & Design System** | [Tailwind CSS 3.4](https://tailwindcss.com/) + `clsx` + `tailwind-merge` |
 | **Iconography** | [Lucide React](https://lucide.dev/) |
 | **Data & State Management** | React Context + Custom Hooks + `localStorage` |
 | **API Integration** | [The Movie Database (TMDB) API v3](https://developer.themoviedb.org/docs) (Optional) |
