@@ -262,7 +262,8 @@ All personal library data is stored locally in your browser via `localStorage` �
 ## 🛠️ Troubleshooting & Resilience
 
 - **TMDB API Unreachable / No API Key**: If `VITE_TMDB_API_KEY` is omitted or the TMDB endpoint is blocked by your network/ISP, CineVault automatically falls back to its built-in 30+ movie dataset with verified CDN posters and backdrops.
-- **Image Loading Protection**: All movie posters and backdrops pass through `getSafeImageUrl` (`src/utils/imageUtils.ts`) with an inline SVG fallback so broken URLs never leave blank cards.
+- **Image Proxy & Fallback**: All movie posters and backdrops pass through `getSafeImageUrl` (`src/utils/imageUtils.ts`), which routes `image.tmdb.org` URLs via `images.weserv.nl` when needed and falls back to a curated cinema image if a URL is missing.
+- **Resilient Trailer URLs**: `getYouTubeEmbedUrl` and `getYouTubeWatchUrl` normalize both raw YouTube video IDs and full `youtube.com` / `youtu.be` URLs.
 
 ---
 
