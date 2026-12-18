@@ -84,6 +84,9 @@
 - **Zero-Setup Offline Mode**: Pre-loaded with 30 iconic, hand-curated movies (`MOCK_MOVIES`) with complete metadata, posters, and cast info.
 - **Live TMDB Integration**: Plug in `VITE_TMDB_API_KEY` to query TMDB v3 via `src/services/movieService.ts`, where `transformTmdbMovie` normalizes credits, trailers, image URLs (`getTmdbImageUrl`), and mood tags (`deriveMoodsFromGenres`).
 
+### 🎬 10. Integrated Trailer Player
+- Watch trailers directly inside `TrailerPlayerModal.tsx` with autoplay YouTube embeds or open them externally via normalized YouTube watch links.
+
 ---
 
 ## 🧭 Application Views & Navigation
