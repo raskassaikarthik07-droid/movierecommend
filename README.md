@@ -149,10 +149,7 @@
    ```bash
    npm run dev
    ```
-   Open your browser at:
-   ```
-   http://localhost:5173
-   ```
+   Open your browser at `http://localhost:3000` (configured in `vite.config.ts`, with `@` aliased to `./src`).
 
 5. **Build for Production**:
    ```bash
