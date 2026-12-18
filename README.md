@@ -25,6 +25,7 @@
 - [Troubleshooting & Resilience](#-troubleshooting--resilience)
 - [Quick Verification Checklist](#-quick-verification-checklist)
 - [Contributing](#-contributing)
+- [Support & Repository Links](#-support--repository-links)
 - [License](#-license)
 
 ---
@@ -288,6 +289,13 @@ Contributions, issues, and feature requests are welcome!
 3. Commit your changes (`git commit -m "feat: add amazing feature"`)
 4. Push to the branch (`git push origin feat/amazing-feature`)
 5. Open a Pull Request
+
+---
+
+## 🔗 Support & Repository Links
+
+- **Repository**: [raskassaikarthik07-droid/movierecommend](https://github.com/raskassaikarthik07-droid/movierecommend)
+- **Report a Bug / Request a Feature**: [Open an Issue](https://github.com/raskassaikarthik07-droid/movierecommend/issues)
 
 ---
 
