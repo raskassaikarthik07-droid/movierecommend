@@ -39,15 +39,14 @@
 - **Fail-Safe Image Engine**: Built-in resilient image resolver with automatic SVG fallbacks to guarantee 100% render reliability without broken images or blank cards.
 
 ### 🎭 2. Mood-Driven Discovery
-- Discover movies tailored to your emotional state:
-  - ⚡ **Adrenaline Rush** (High-octane action & spectacle)
-  - 🧠 **Mind-Bending** (Psychological thrillers & sci-fi puzzles)
-  - ☀️ **Feel-Good Warmth** (Uplifting comedies & comfort films)
-  - 💧 **Deep & Emotional** (Award-winning dramas & poignant stories)
-  - 🌑 **Dark & Gritty** (Neo-noir, crime epics, & intense narratives)
-  - 👻 **Spine-Chilling** (Horror & suspense)
-  - 🎈 **Light & Fun** (Animated masterpieces & adventures)
-  - 🏔️ **Epic Journey** (Grand-scale cinematic sagas)
+- Discover up to 6 curated matches tailored to your emotional state via `MoodSelector.tsx`:
+  - 🧠 **Make Me Think** (Psychological thrillers & sci-fi puzzles)
+  - 🔥 **Adrenaline** (High-octane action & spectacle)
+  - 🧭 **Escape Reality** (Immersive worlds & epic adventures)
+  - 😂 **Funny** (Comedies & feel-good favorites)
+  - ❤️ **Romantic** (Love stories & heartfelt dramas)
+  - 👻 **Scary** (Horror & suspense)
+  - 😊 **Emotional** (Award-winning dramas & poignant stories)
 
 ### 🎲 3. "Surprise Me" Roulette
 - Feeling indecisive? Spin the cinematic roulette wheel with customizable filters by genre, minimum IMDb rating, and decade to instantly pick your next watch.
