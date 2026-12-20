@@ -157,11 +157,12 @@
    ```
    Open your browser at `http://localhost:3000` (configured in `vite.config.ts`, with `@` aliased to `./src`).
 
-5. **Build for Production**:
+5. **Build & Preview for Production**:
    ```bash
    npm run build
+   npm run preview
    ```
-   The compiled static assets will be output to the `dist/` directory.
+   `npm run build` runs TypeScript type-checking (`tsc`) followed by `vite build`, outputting static assets to `dist/`. Use `npm run preview` to verify the production bundle locally.
 
 ---
 
