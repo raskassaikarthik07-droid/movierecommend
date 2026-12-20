@@ -87,6 +87,9 @@
 ### 🎬 10. Integrated Trailer Player
 - Watch trailers directly inside `TrailerPlayerModal.tsx` with autoplay YouTube embeds or open them externally via normalized YouTube watch links.
 
+### 🎚️ 11. Advanced Filter & Sort Drawer
+- Slide-over `FilterDrawer.tsx` with real-time match count, genre pills (`All`, `Sci-Fi`, `Action`, `Drama`, `Adventure`, `Crime`, `Comedy`, `Mystery`, `Animation`, `Horror`, `Romance`), minimum rating, maximum runtime, and release year range filters.
+
 ---
 
 ## 🧭 Application Views & Navigation
