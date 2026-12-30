@@ -52,11 +52,10 @@
 - Feeling indecisive? `SurpriseMeModal.tsx` runs an animated 20-step reel spin across your movie catalog to pick a random recommendation, with instant actions to re-spin, play the trailer, open details, or add to your watchlist.
 
 ### ⚖️ 4. Side-by-Side Movie Comparison Engine
-- Compare any two films head-to-head across critical metrics:
-  - IMDb ratings & audience popularity
-  - Box office gross & production budget
+- Compare up to **3 films** simultaneously in `ComparePage.tsx` with automatic winner highlights across:
+  - IMDb/TMDB ratings & audience popularity
   - Runtime, release year, and director
-  - Genre distribution & award recognition
+  - Genre distribution & critical acclaim/awards
 
 ### 📂 5. Watchlist & Custom Curated Collections
 - **Watchlist Tracker**: Easily save movies for later and mark them as watched with a single click.
