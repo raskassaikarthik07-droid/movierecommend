@@ -49,7 +49,7 @@
   - 😊 **Emotional** (Award-winning dramas & poignant stories)
 
 ### 🎲 3. "Surprise Me" Roulette
-- Feeling indecisive? Spin the cinematic roulette wheel with customizable filters by genre, minimum IMDb rating, and decade to instantly pick your next watch.
+- Feeling indecisive? `SurpriseMeModal.tsx` runs an animated 20-step reel spin across your movie catalog to pick a random recommendation, with instant actions to re-spin, play the trailer, open details, or add to your watchlist.
 
 ### ⚖️ 4. Side-by-Side Movie Comparison Engine
 - Compare any two films head-to-head across critical metrics:
