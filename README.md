@@ -63,10 +63,9 @@
 - **Zero-Friction Storage**: Instant persistence in `localStorage` — no sign-up or backend database required.
 
 ### 🧬 6. Movie DNA Profile & Taste Analytics
-- Analyzes your watch history to compute your unique cinema profile:
-  - Top genres & subgenres breakdown
-  - Preferred release eras (Golden Age, 80s/90s classics, Modern era)
-  - Average rating taste curve and watch statistics
+- Analyzes your watch history in `ProfilePage.tsx` to compute your unique cinema profile:
+  - Genre DNA breakdown (`Sci-Fi`, `Drama`, `Thriller`, `Action`, and `Other`)
+  - Total hours watched, personal ratings, achievements, and recent activity feed
 
 ### ⚡ 7. Instant Command Palette (`Ctrl + K` / `Cmd + K`)
 - Global keyboard-driven spotlight search with arrow-key navigation and recent search quick-picks.
