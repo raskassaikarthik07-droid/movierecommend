@@ -34,6 +34,7 @@
 
 ### 🌟 1. Cinema-Grade Expansive Layout
 - **Full Widescreen Experience**: Dynamically expands across monitors up to `1920px+` ultra-wide screens with balanced edge-to-edge padding.
+- **Interactive Parallax Hero**: `Hero.tsx` renders a full-bleed spotlight banner with mouse-tracked parallax (automatically disabled when `prefers-reduced-motion` is enabled) and quick actions for trailer playback, watchlist, comparison, and details.
 - **Dynamic Atmospheric Backdrop**: Hovering over movie cards smoothly transitions a blurred ambient backdrop (`hoveredBackdrop`) paired with subtle film-grain and radial glow layers.
 - **High-Fidelity Visuals**: Features high-resolution movie posters and panoramic backdrops served via fast CDNs.
 - **Fail-Safe Image Engine**: Built-in resilient image resolver with automatic SVG fallbacks to guarantee 100% render reliability without broken images or blank cards.
