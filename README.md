@@ -89,6 +89,9 @@
 ### 🎚️ 11. Advanced Filter & Sort Drawer
 - Slide-over `FilterDrawer.tsx` with real-time match count, genre pills (`All`, `Sci-Fi`, `Action`, `Drama`, `Adventure`, `Crime`, `Comedy`, `Mystery`, `Animation`, `Horror`, `Romance`), minimum rating, maximum runtime, and release year range filters.
 
+### 🧭 12. Floating Glass Navbar & Theme Switcher
+- Sticky glassmorphic header (`Navbar.tsx`) with live counters for Watchlist and Compare, quick triggers for Command Search and Surprise Me, and a persistent light/dark theme toggle (`toggleTheme`).
+
 ---
 
 ## 🧭 Application Views & Navigation
