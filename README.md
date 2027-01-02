@@ -92,6 +92,9 @@
 ### 🧭 12. Floating Glass Navbar & Theme Switcher
 - Sticky glassmorphic header (`Navbar.tsx`) with live counters for Watchlist and Compare, quick triggers for Command Search and Surprise Me, and a persistent light/dark theme toggle (`toggleTheme`).
 
+### 🎞️ 13. Smooth Horizontal Movie Carousels
+- Curated horizontal rails (`MovieCarousel.tsx`) with `±600px` smooth left/right scroll controls, category badges, subtitles, and quick navigation to the full Explore catalog.
+
 ---
 
 ## 🧭 Application Views & Navigation
