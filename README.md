@@ -93,14 +93,14 @@
 
 ## 🧭 Application Views & Navigation
 
-| View | Page Component | Description |
-|---|---|---|
-| `home` | `HomePage.tsx` | Spotlight hero banner, mood selector, and curated horizontal movie rails |
-| `explore` | `ExplorePage.tsx` | Full filterable catalog with genre, year, and rating controls |
-| `watchlist` | `WatchlistPage.tsx` | Personal watchlist and watched film tracker |
-| `collections` | `CollectionsPage.tsx` | Custom user-created movie shelves |
-| `compare` | `ComparePage.tsx` | Side-by-side comparison across ratings, runtime, and box office |
-| `profile` | `ProfilePage.tsx` | Movie DNA analytics, genre breakdown, and taste profile |
+| Tab Label | View ID | Page Component | Description |
+|---|---|---|---|
+| **Discover** | `home` | `HomePage.tsx` | Spotlight hero banner, mood selector, and curated horizontal movie rails |
+| **Explore** | `explore` | `ExplorePage.tsx` | Full filterable catalog with genre, year, and rating controls |
+| **Watchlist** | `watchlist` | `WatchlistPage.tsx` | Personal watchlist and watched film tracker |
+| **Collections** | `collections` | `CollectionsPage.tsx` | Custom user-created movie shelves |
+| **Compare** | `compare` | `ComparePage.tsx` | Side-by-side comparison across ratings, runtime, and box office |
+| **Profile** | `profile` | `ProfilePage.tsx` | Movie DNA analytics, genre breakdown, and taste profile |
 
 ---
 
